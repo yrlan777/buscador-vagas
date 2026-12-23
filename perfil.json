@@ -1,4 +1,53 @@
-"palavras_prioritarias_titulo": [
+{
+  "nome": "Yrlan Kléber Silva Ramos",
+  "email": "yrlankleber@gmail.com",
+  "telefone": "(81) 98319-1470",
+  "cidade": "Camaragibe / Recife - PE",
+  "linkedin": "https://www.linkedin.com/in/yrlan-kléber",
+  "github": "",
+  "modelo_preferido": ["presencial em Recife", "hibrido em Recife", "remoto"],
+  "nivel": "Assistente / Auxiliar / Júnior / Analista Júnior (não aceitar estágio nem jovem aprendiz)",
+  "formacao": "Bacharelado em Sistemas de Informação - Universidade Federal Rural de Pernambuco (UFRPE) - Conclusão prevista para 2026",
+  "objetivo": "Atuar nas rotinas administrativas, financeiras, suporte/TI ou marketing, oferecendo suporte à equipe, controle de documentos, relatórios, comunicação e atendimento.",
+  "stack": [
+    "TOTVS (intermediário)",
+    "ZEEV (intermediário)",
+    "1DOC",
+    "SGT",
+    "BASE-B",
+    "Excel (intermediário)",
+    "Canva (intermediário)",
+    "CapCut (intermediário)",
+    "Inglês (intermediário)",
+    "Inbound Marketing",
+    "Outbound Marketing"
+  ],
+  "experiencias_destaque": [
+    "SENAI (2025-2026) - Estagiário Administrativo/TI: apropriação financeira, atualização de planilhas financeiras, contato com clientes, emissão de documentos financeiros, termos, memorandos e documentos de compra (nota fiscal, ordem de pagamento), abertura de chamados interequipes e uso de TOTVS, SGT, 1DOC, BASE-B e ZEEV.",
+    "Taynara S. Santos (2024) - Auxiliar Administrativo: tratamento e seleção de documentos físicos para conversão digital e arquivamento de documentos financeiros físicos.",
+    "Seed a Bit Tecnologia - Empresa Júnior (2022-2024) - Analista de Marketing e Operações: criação de conteúdo visual e textual para Instagram, e-mail, Discord e LinkedIn; organização de eventos e endomarketing; organização de fluxo de caixa, certificados, termos de voluntariado e dados de membros e clientes."
+  ],
+  "cursos": [
+    "Inbound Marketing - Rock Content",
+    "Outbound Marketing - Rock Content",
+    "Comunicação - Rock Content",
+    "Academia de Vendas - FEJEPE",
+    "Excel - Santander Cursos"
+  ],
+  "termos_busca": [
+    "assistente administrativo",
+    "auxiliar administrativo",
+    "analista administrativo junior",
+    "suporte administrativo",
+    "assistente financeiro",
+    "assistente de marketing",
+    "assistente de operacoes",
+    "suporte ti",
+    "analista de ti junior",
+    "assistente de ti",
+    "tecnico de suporte"
+  ],
+  "palavras_prioritarias_titulo": [
     "administrativo",
     "administrativa",
     "administração",
@@ -23,3 +72,4 @@
     "gerente",
     "coordenador"
   ]
+}
