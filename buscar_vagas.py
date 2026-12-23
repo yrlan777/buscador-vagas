@@ -83,7 +83,7 @@ Empresa: {empresa}
 Descrição: {str(descricao)[:4000]}
 """
     resp = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -111,7 +111,7 @@ def main():
 
         try:
             df = scrape_jobs(
-                site_name=["indeed", "linkedin", "glassdoor"],
+                site_name=["indeed"],
                 search_term=termo,
                 location="Recife, Pernambuco, Brazil",
                 results_wanted=20,
@@ -140,22 +140,22 @@ def main():
 
             eh_prioritaria = titulo_prioritario(titulo, perfil)
             descricao = row.get("description", "")
-            if not descricao or pd.isna(descricao):
-                continue
+            tem_descricao = bool(descricao) and not pd.isna(descricao)
 
-            try:
-                avaliacao = avaliar_com_gemini(
-                    client,
-                    perfil,
-                    titulo,
-                    str(row.get("company", "")),
-                    descricao,
-                )
-            except Exception as e:
-                print(f"Erro na API do Gemini para '{titulo}': {e}")
-                continue
+            avaliacao = None
+            if tem_descricao:
+                try:
+                    avaliacao = avaliar_com_gemini(
+                        client,
+                        perfil,
+                        titulo,
+                        str(row.get("company", "")),
+                        descricao,
+                    )
+                except Exception as e:
+                    print(f"Erro na API do Gemini para '{titulo}': {e}")
 
-            if avaliacao["aplicar"] or eh_prioritaria:
+            if avaliacao and (avaliacao["aplicar"] or eh_prioritaria):
                 vagas.append({
                     "id": gerar_id(link),
                     "titulo": titulo,
@@ -166,6 +166,23 @@ def main():
                     "modelo_trabalho": avaliacao["modelo_trabalho"],
                     "stack": avaliacao["stack_principal"],
                     "resumo_ia": avaliacao["resumo"],
+                    "link": link,
+                    "data_coleta": hoje,
+                    "status": "nova",
+                    "respostas_geradas": {}
+                })
+                novas_adicionadas += 1
+            elif eh_prioritaria:
+                vagas.append({
+                    "id": gerar_id(link),
+                    "titulo": titulo,
+                    "empresa": str(row.get("company", "")),
+                    "plataforma": str(row.get("site", "")).capitalize(),
+                    "nota_ia": 0,
+                    "prioritaria": True,
+                    "modelo_trabalho": "Não informado",
+                    "stack": [],
+                    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
                     "link": link,
                     "data_coleta": hoje,
                     "status": "nova",
