@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import hashlib
 from datetime import datetime
@@ -32,6 +33,20 @@ def salvar_json(caminho, dados):
 def gerar_id(link):
     return hashlib.md5(link.encode("utf-8")).hexdigest()[:10]
 
+def titulo_bloqueado(titulo, perfil):
+    t = str(titulo).lower()
+    for palavra in perfil.get("palavras_bloqueadas_titulo", []):
+        if re.search(rf"\b{re.escape(palavra.lower())}\b", t):
+            return True
+    return False
+
+def titulo_prioritario(titulo, perfil):
+    t = str(titulo).lower()
+    for palavra in perfil.get("palavras_prioritarias_titulo", []):
+        if re.search(rf"\b{re.escape(palavra.lower())}\b", t):
+            return True
+    return False
+
 def avaliar_com_gemini(client, perfil, titulo, empresa, descricao):
     resumo_perfil = f"""
 Formação: {perfil['formacao']}
@@ -43,8 +58,18 @@ Experiências: {' | '.join(perfil.get('experiencias_destaque', []))}
 Cursos: {', '.join(perfil.get('cursos', []))}
 """
     prompt = f"""
-Avalie a compatibilidade da vaga abaixo com o perfil do candidato e dê uma nota de 0 a 10.
-Defina aplicar=true apenas se a nota for >= 7.
+Avalie a compatibilidade da vaga abaixo com o perfil do candidato e dê uma nota de 0 a 10 seguindo estes critérios:
+- Área e atividades (peso 4): aderência a rotinas administrativas, financeiras, operações, marketing ou suporte de TI.
+- Ferramentas e skills (peso 2): uso de Excel, TOTVS, ZEEV, 1DOC, sistemas de gestão, Canva ou atendimento.
+- Nível do cargo (peso 2): compatível com Assistente, Auxiliar, Trainee ou Júnior/Analista Júnior.
+- Localização e modelo (peso 2): Remoto ou Híbrido/Presencial em Recife ou Região Metropolitana.
+
+REGRAS RÍGIDAS DE DESCARTE (dê nota <= 2 e aplicar=false):
+- Vaga de Estágio, Estagiário ou Jovem Aprendiz.
+- Vaga presencial em outra cidade/estado fora da Região Metropolitana do Recife.
+- Vaga de nível Sênior ou liderança.
+
+Defina aplicar=true apenas se a nota for >= 6.
 No campo modelo_trabalho, retorne apenas: Remoto, Híbrido, Presencial ou Não informado.
 
 PERFIL:
@@ -80,8 +105,8 @@ def main():
                 site_name=["indeed", "linkedin", "glassdoor"],
                 search_term=termo,
                 location="Recife, Pernambuco, Brazil",
-                results_wanted=15,
-                hours_old=24,
+                results_wanted=20,
+                hours_old=168,
                 country_indeed="Brazil",
             )
         except Exception as e:
@@ -97,6 +122,11 @@ def main():
                 continue
 
             vistas.add(link)
+            titulo = str(row.get("title", ""))
+            if titulo_bloqueado(titulo, perfil):
+                continue
+
+            eh_prioritaria = titulo_prioritario(titulo, perfil)
             descricao = row.get("description", "")
             if not descricao or pd.isna(descricao):
                 continue
@@ -105,21 +135,22 @@ def main():
                 avaliacao = avaliar_com_gemini(
                     client,
                     perfil,
-                    str(row.get("title", "")),
+                    titulo,
                     str(row.get("company", "")),
                     descricao,
                 )
             except Exception as e:
-                print(f"Erro na API do Gemini para '{row.get('title', '')}': {e}")
+                print(f"Erro na API do Gemini para '{titulo}': {e}")
                 continue
 
-            if avaliacao["aplicar"]:
+            if avaliacao["aplicar"] or eh_prioritaria:
                 vagas.append({
                     "id": gerar_id(link),
-                    "titulo": str(row.get("title", "")),
+                    "titulo": titulo,
                     "empresa": str(row.get("company", "")),
                     "plataforma": str(row.get("site", "")).capitalize(),
                     "nota_ia": avaliacao["nota"],
+                    "prioritaria": eh_prioritaria,
                     "modelo_trabalho": avaliacao["modelo_trabalho"],
                     "stack": avaliacao["stack_principal"],
                     "resumo_ia": avaliacao["resumo"],
