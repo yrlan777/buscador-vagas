@@ -12,6 +12,7 @@ from google.genai import types
 ARQUIVO_PERFIL = "perfil.json"
 ARQUIVO_VAGAS = "vagas.json"
 ARQUIVO_VISTAS = "vagas_vistas.json"
+MAX_VAGAS = 100
 
 class AvaliacaoVaga(BaseModel):
     nota: int
@@ -99,7 +100,14 @@ def main():
     hoje = datetime.now().strftime("%Y-%m-%d")
     novas_adicionadas = 0
 
+    if len(vagas) >= MAX_VAGAS:
+        print(f"Limite de {MAX_VAGAS} vagas já atingido.")
+        return
+
     for termo in perfil.get("termos_busca", []):
+        if len(vagas) >= MAX_VAGAS:
+            break
+
         try:
             df = scrape_jobs(
                 site_name=["indeed", "linkedin", "glassdoor"],
@@ -117,6 +125,9 @@ def main():
             continue
 
         for _, row in df.iterrows():
+            if len(vagas) >= MAX_VAGAS:
+                break
+
             link = str(row.get("job_url", "")).strip()
             if not link or link in vistas:
                 continue
@@ -163,7 +174,7 @@ def main():
 
     salvar_json(ARQUIVO_VISTAS, list(vistas))
     salvar_json(ARQUIVO_VAGAS, vagas)
-    print(f"Concluído. {novas_adicionadas} novas vagas aprovadas salvas em {ARQUIVO_VAGAS}.")
+    print(f"Concluído. {novas_adicionadas} novas vagas aprovadas salvas em {ARQUIVO_VAGAS} (total: {len(vagas)}/{MAX_VAGAS}).")
 
 if __name__ == "__main__":
     main()
