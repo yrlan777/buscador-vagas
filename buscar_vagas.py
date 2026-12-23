@@ -13,6 +13,7 @@ ARQUIVO_PERFIL = "perfil.json"
 ARQUIVO_VAGAS = "vagas.json"
 ARQUIVO_VISTAS = "vagas_vistas.json"
 MAX_VAGAS = 100
+MAX_VISTAS = 100
 
 class AvaliacaoVaga(BaseModel):
     nota: int
@@ -96,7 +97,7 @@ def main():
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     perfil = carregar_json(ARQUIVO_PERFIL, {})
     vagas = carregar_json(ARQUIVO_VAGAS, [])
-    vistas = set(carregar_json(ARQUIVO_VISTAS, []))
+    vistas = carregar_json(ARQUIVO_VISTAS, [])
     hoje = datetime.now().strftime("%Y-%m-%d")
     novas_adicionadas = 0
 
@@ -132,7 +133,7 @@ def main():
             if not link or link in vistas:
                 continue
 
-            vistas.add(link)
+            vistas.append(link)
             titulo = str(row.get("title", ""))
             if titulo_bloqueado(titulo, perfil):
                 continue
@@ -172,7 +173,7 @@ def main():
                 })
                 novas_adicionadas += 1
 
-    salvar_json(ARQUIVO_VISTAS, list(vistas))
+    salvar_json(ARQUIVO_VISTAS, vistas[-MAX_VISTAS:])
     salvar_json(ARQUIVO_VAGAS, vagas)
     print(f"Concluído. {novas_adicionadas} novas vagas aprovadas salvas em {ARQUIVO_VAGAS} (total: {len(vagas)}/{MAX_VAGAS}).")
 
