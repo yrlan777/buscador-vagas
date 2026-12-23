@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador de Vagas — Yrlan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 py-8">
+    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">Buscador de Vagas</h1>
+        <p class="text-slate-400 text-sm">Atualizado automaticamente via GitHub Actions + Gemini</p>
+      </div>
+      <div class="flex gap-2">
+        <button id="btn-recarregar" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-sm font-medium">
+          Recarregar
+        </button>
+      </div>
+    </header>
+
+    <section class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <p class="text-slate-400 text-xs uppercase">Total de vagas</p>
+        <p id="kpi-total" class="text-2xl font-bold mt-1">0</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <p class="text-slate-400 text-xs uppercase">Prioritárias (Adm/TI)</p>
+        <p id="kpi-prioritarias" class="text-2xl font-bold mt-1 text-emerald-400">0</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <p class="text-slate-400 text-xs uppercase">Nota média IA</p>
+        <p id="kpi-media" class="text-2xl font-bold mt-1 text-sky-400">0.0</p>
+      </div>
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-4">
+        <p class="text-slate-400 text-xs uppercase">Em processo / Aplicadas</p>
+        <p id="kpi-ativas" class="text-2xl font-bold mt-1 text-amber-400">0</p>
+      </div>
+    </section>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-xl p-4 mb-6 grid grid-cols-1 md:grid-cols-4 gap-3">
+      <input id="filtro-busca" type="text" placeholder="Buscar título ou empresa..."
+        class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-sky-500" />
+      <select id="filtro-modelo" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm">
+        <option value="">Todos os modelos</option>
+        <option value="Remoto">Remoto</option>
+        <option value="Híbrido">Híbrido</option>
+        <option value="Presencial">Presencial</option>
+      </select>
+      <select id="filtro-status" class="bg-slate-950 border border-slate-800 rounded-lg px-3 py-2 text-sm">
+        <option value="">Todos os status</option>
+        <option value="nova">Nova</option>
+        <option value="aplicada">Aplicada</option>
+        <option value="entrevista">Entrevista</option>
+        <option value="descartada">Descartada</option>
+      </select>
+      <label class="flex items-center gap-2 text-sm text-slate-300 px-2">
+        <input id="filtro-prioritaria" type="checkbox" class="rounded bg-slate-950 border-slate-700" />
+        Só prioritárias (Adm/TI)
+      </label>
+    </section>
+
+    <section class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-slate-950/60 text-slate-400 text-xs uppercase">
+            <tr>
+              <th class="px-4 py-3">Vaga</th>
+              <th class="px-4 py-3">Empresa</th>
+              <th class="px-4 py-3">Modelo</th>
+              <th class="px-4 py-3">Nota</th>
+              <th class="px-4 py-3">Status</th>
+              <th class="px-4 py-3">Data</th>
+              <th class="px-4 py-3 text-right">Link</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-vagas" class="divide-y divide-slate-800"></tbody>
+        </table>
+      </div>
+      <div id="vazio" class="hidden text-center py-10 text-slate-400 text-sm">
+        Nenhuma vaga encontrada com esses filtros.
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let vagas = [];
+
+    const badgeStatus = (s) => {
+      const map = {
+        nova: "bg-slate-800 text-slate-200",
+        aplicada: "bg-sky-900/60 text-sky-300",
+        entrevista: "bg-emerald-900/60 text-emerald-300",
+        descartada: "bg-rose-900/60 text-rose-300"
+      };
+      return map[s] || map.nova;
+    };
+
+    function render() {
+      const q = document.getElementById("filtro-busca").value.toLowerCase();
+      const modelo = document.getElementById("filtro-modelo").value;
+      const status = document.getElementById("filtro-status").value;
+      const soPrio = document.getElementById("filtro-prioritaria").checked;
+
+      const filtradas = vagas
+        .filter(v => (!q || `${v.titulo} ${v.empresa}`.toLowerCase().includes(q)))
+        .filter(v => (!modelo || v.modelo_trabalho === modelo))
+        .filter(v => (!status || v.status === status))
+        .filter(v => (!soPrio || v.prioritaria))
+        .sort((a, b) => (b.prioritaria - a.prioritaria) || (b.nota_ia - a.nota_ia));
+
+      document.getElementById("kpi-total").textContent = vagas.length;
+      document.getElementById("kpi-prioritarias").textContent = vagas.filter(v => v.prioritaria).length;
+      const media = vagas.length ? (vagas.reduce((s, v) => s + (Number(v.nota_ia) || 0), 0) / vagas.length).toFixed(1) : "0.0";
+      document.getElementById("kpi-media").textContent = media;
+      document.getElementById("kpi-ativas").textContent = vagas.filter(v => v.status === "aplicada" || v.status === "entrevista").length;
+
+      const tbody = document.getElementById("tabela-vagas");
+      const vazio = document.getElementById("vazio");
+      tbody.innerHTML = "";
+
+      if (!filtradas.length) {
+        vazio.classList.remove("hidden");
+        return;
+      }
+      vazio.classList.add("hidden");
+
+      for (const v of filtradas) {
+        const tr = document.createElement("tr");
+        tr.className = "hover:bg-slate-800/40";
+        tr.innerHTML = `
+          <td class="px-4 py-3">
+            <div class="font-medium text-slate-100 flex items-center gap-2">
+              <span>${v.titulo}</span>
+              ${v.prioritaria ? '<span class="text-[10px] px-2 py-0.5 rounded-full bg-emerald-900/70 text-emerald-300">VIP</span>' : ""}
+            </div>
+            <p class="text-xs text-slate-400 mt-1 max-w-md">${v.resumo_ia || ""}</p>
+          </td>
+          <td class="px-4 py-3 text-slate-300">${v.empresa || "-"}<div class="text-xs text-slate-500">${v.plataforma || ""}</div></td>
+          <td class="px-4 py-3 text-slate-300">${v.modelo_trabalho || "-"}</td>
+          <td class="px-4 py-3 font-semibold ${v.nota_ia >= 7 ? "text-emerald-400" : "text-amber-300"}">${v.nota_ia}/10</td>
+          <td class="px-4 py-3"><span class="text-xs px-2 py-1 rounded-full ${badgeStatus(v.status)}">${v.status || "nova"}</span></td>
+          <td class="px-4 py-3 text-slate-400 text-xs">${v.data_coleta || "-"}</td>
+          <td class="px-4 py-3 text-right">
+            <a href="${v.link}" target="_blank" rel="noopener" class="inline-block px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-xs font-medium text-white">
+              Abrir
+            </a>
+          </td>
+        `;
+        tbody.appendChild(tr);
+      }
+    }
+
+    async function carregar() {
+      const resp = await fetch("vagas.json?t=" + Date.now());
+      vagas = await resp.json();
+      render();
+    }
+
+    ["filtro-busca", "filtro-modelo", "filtro-status", "filtro-prioritaria"].forEach(id => {
+      document.getElementById(id).addEventListener("input", render);
+      document.getElementById(id).addEventListener("change", render);
+    });
+    document.getElementById("btn-recarregar").addEventListener("click", carregar);
+    carregar();
+  </script>
+</body>
+</html>
