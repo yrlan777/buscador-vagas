@@ -393,5 +393,142 @@
     "data_coleta": "2026-12-24",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "45a3d530da",
+    "titulo": "Secretária/Recepcionista",
+    "empresa": "NIGH Nucleo Integrado de Gastro Hepatologia",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Atendimento",
+      "Rotinas Administrativas",
+      "Comunicação",
+      "Informática"
+    ],
+    "resumo_ia": "A vaga é para Secretária/Recepcionista no bairro das Graças, em Recife/PE, exigindo atendimento, suporte administrativo e organização de rotinas. O perfil do candidato possui forte aderência em rotinas administrativas, atendimento, comunicação e ferramentas de escritório. A localização é perfeitamente compatível (Recife) e o nível da vaga (efetivo/CLT, nível operacional/suporte) alinha-se bem às expectativas, embora a formação seja em Sistemas de Informação. A nota foi 7 pela boa compatibilidade de localização, nível e tarefas administrativas.",
+    "link": "https://br.indeed.com/viewjob?jk=833f1292e3d11ae4",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "c0dbb33faa",
+    "titulo": "Assistente Administrativo | Recife",
+    "empresa": "Bruno Vanderlei Advogados",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Atendimento ao Cliente"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo em Recife é compatível com o perfil, pois exige rotinas administrativas e atendimento, alinhando-se com a experiência prévia da candidata. O nível é de Assistente (CLT) e a localização é em Recife no modelo híbrido, atendendo aos requisitos. A única ressalva menor é a falta de foco em sistemas específicos como TOTVS, mas as habilidades gerais de organização e planilhas compensam.",
+    "link": "https://br.indeed.com/viewjob?jk=216f51892a792583",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "332e4b446b",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "PESSOAS & NEGOCIOS - GESTAO DE PESSOAS E CONSULTORIA LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Sistemas de Gestao",
+      "Rotinas Administrativas",
+      "Faturamento"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo em Recife e altamente compativel com o perfil, pois exige rotinas administrativas, faturamento, emissao de notas fiscais e controle de planilhas, alinhando-se diretamente a experiencia previa do candidato no SENAI e seu objetivo profissional.",
+    "link": "https://br.indeed.com/viewjob?jk=8bc1698cf4ee1ca7",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "3b129e41f0",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "Recibom",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Atendimento"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Recibom possui excelente aderência ao perfil do candidato, exigindo rotinas administrativas, controle de documentos, planilhas e atendimento, que estão alinhadas com suas experiências anteriores. O nível do cargo é de Auxiliar (compatível) e a localização atende à preferência. Apenas não há menção explícita à cidade, mas assume-se Recife pelo nome da empresa e contexto metropolitano.",
+    "link": "https://br.indeed.com/viewjob?jk=37f5d563f0b8ef1b",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "0902f45abc",
+    "titulo": "Analista Financeiro Jr.",
+    "empresa": "Bruno Vanderlei Advogados",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "OMIE",
+      "Finanças",
+      "Tesouraria"
+    ],
+    "resumo_ia": "A vaga de Analista Financeiro Jr. na Bruno Vanderlei Advogados exige Superior Completo em Administração, Ciências Contábeis ou áreas afins (o candidato cursa Sistemas de Informação). No entanto, o candidato possui forte experiência prática em rotinas financeiras (apropriação financeira, planilhas, contas a pagar) obtida no SENAI e empresa júnior, além de domínio de Excel e familiaridade com ERPs. Como a vaga é presencial em Recife e de nível Júnior, a compatibilidade é boa, embora a exigência de formação específica possa ser um entrave.",
+    "link": "https://br.indeed.com/viewjob?jk=41410b03d8b5b9fd",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "7cdd56daa2",
+    "titulo": "ANALISTA ADMINSTRATIVO COMERCIAL - CONCESSIONÁRIAS",
+    "empresa": "ADTSA",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Sistemas de Gestão",
+      "Rotinas Administrativas",
+      "Faturamento"
+    ],
+    "resumo_ia": "A vaga de Analista Administrativo Comercial na ADTSA em Recife apresenta boa aderência às competências administrativas e financeiras do candidato, utilizando Excel e sistemas de gestão. O nível é compatível com Analista e a localização é na Região Metropolitana do Recife, preenchendo os critérios necessários para aplicação.",
+    "link": "https://br.indeed.com/viewjob?jk=91c25eb05ce1eac3",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "e1d36816a9",
+    "titulo": "Assistente Financeiro II",
+    "empresa": "Bruno Vanderlei Advogados",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "ERP financeiro",
+      "Sistemas internos"
+    ],
+    "resumo_ia": "A vaga de Assistente Financeiro II exige experiência com rotinas financeiras e faturamento, área aderente ao perfil e com peso relevante nas atividades administrativas e financeiras. O nível do cargo é de Assistente, compatível com a aspiração do candidato. O modelo é presencial em Recife, atendendo à preferência geográfica. O candidato possui experiência prévia em rotinas financeiras e Excel intermediário, embora a vaga exija 2 anos de experiência e o candidato possua vivência mais recente de estágio, o que reduz levemente a aderência total, mas mantém a nota em patamar de aplicação.",
+    "link": "https://br.indeed.com/viewjob?jk=9614579fb9205228",
+    "data_coleta": "2026-12-25",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
