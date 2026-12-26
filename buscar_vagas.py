@@ -14,8 +14,8 @@ from google.genai import types
 ARQUIVO_PERFIL = "perfil.json"
 ARQUIVO_VAGAS = "vagas.json"
 ARQUIVO_VISTAS = "vagas_vistas.json"
-MAX_VAGAS = 100
-MAX_VISTAS = 100
+MAX_VISTAS_DIA = 100
+MAX_HISTORICO_VISTAS = 1000
 
 class AvaliacaoVaga(BaseModel):
     nota: int
@@ -114,14 +114,11 @@ def main():
     vagas = carregar_json(ARQUIVO_VAGAS, [])
     vistas = carregar_json(ARQUIVO_VISTAS, [])
     hoje = datetime.now().strftime("%Y-%m-%d")
+    vistas_hoje = 0
     novas_adicionadas = 0
 
-    if len(vagas) >= MAX_VAGAS:
-        print(f"Limite de {MAX_VAGAS} vagas já atingido.")
-        return
-
     for termo in perfil.get("termos_busca", []):
-        if len(vagas) >= MAX_VAGAS:
+        if vistas_hoje >= MAX_VISTAS_DIA:
             break
 
         try:
@@ -142,7 +139,7 @@ def main():
             continue
 
         for _, row in df.iterrows():
-            if len(vagas) >= MAX_VAGAS:
+            if vistas_hoje >= MAX_VISTAS_DIA:
                 break
 
             link = str(row.get("job_url", "")).strip()
@@ -150,6 +147,8 @@ def main():
                 continue
 
             vistas.append(link)
+            vistas_hoje += 1
+
             titulo = str(row.get("title", ""))
             if titulo_bloqueado(titulo, perfil):
                 continue
@@ -186,3 +185,32 @@ def main():
                     "link": link,
                     "data_coleta": hoje,
                     "status": "nova",
+                    "respostas_geradas": {}
+                })
+                novas_adicionadas += 1
+            elif eh_prioritaria:
+                vagas.append({
+                    "id": gerar_id(link),
+                    "titulo": titulo,
+                    "empresa": str(row.get("company", "")),
+                    "plataforma": str(row.get("site", "")).capitalize(),
+                    "nota_ia": 0,
+                    "prioritaria": True,
+                    "modelo_trabalho": "Não informado",
+                    "stack": [],
+                    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+                    "link": link,
+                    "data_coleta": hoje,
+                    "status": "nova",
+                    "respostas_geradas": {}
+                })
+                novas_adicionadas += 1
+
+        time.sleep(5)
+
+    salvar_json(ARQUIVO_VISTAS, vistas[-MAX_HISTORICO_VISTAS:])
+    salvar_json(ARQUIVO_VAGAS, vagas)
+    print(f"Concluído. {vistas_hoje}/{MAX_VISTAS_DIA} vagas vistas hoje. {novas_adicionadas} novas aprovadas (total em {ARQUIVO_VAGAS}: {len(vagas)}).")
+
+if __name__ == "__main__":
+    main()
