@@ -860,5 +860,373 @@
     "data_coleta": "2026-12-26",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "6ea793ba23",
+    "titulo": "Assistente Administrativo | Central de Autorização | Hospital Esperança",
+    "empresa": "Rede D'Or",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Gestão de Documentos"
+    ],
+    "resumo_ia": "A vaga é de Assistente Administrativo na Rede D'Or (Hospital Esperança) em Recife/Olinda, com atividades voltadas a rotinas administrativas, atendimento e organização de planilhas. O nível do cargo é compatível (Assistente) e a localização atende à preferência do candidato (Recife e Região Metropolitana). A pontuação foi 7, garantindo a recomendação de candidatura.",
+    "link": "https://br.indeed.com/viewjob?jk=43255ee86f769fd2",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "06b8c6776a",
+    "titulo": "Assistente Administrativo",
+    "empresa": "LOGER ARMAZENAGEM E INTRALOGISTICA LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 6,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo na LOGER ARMAZENAGEM E INTRALOGISTICA LTDA exige rotinas administrativas, controle de chamados e Excel, o que se alinha bem com o perfil do candidato. O modelo é presencial, mas localizado na Região Metropolitana do Recife, atendendo aos critérios de aceitação.",
+    "link": "https://br.indeed.com/viewjob?jk=39f115a87fa5863f",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "1b3502e59c",
+    "titulo": "ASSISTENTE ADMINISTRATIVO (Santa Casa de Misericórdia do Recife)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Rotinas Administrativas",
+      "Financeiro",
+      "Atendimento",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo na Santa Casa de Misericórdia do Recife possui alta compatibilidade com o perfil. Envolve rotinas administrativas, financeiras (contas a pagar/receber, emissão de boletos, cobrança) e atendimento, alinhadas com a experiência prévia do candidato no SENAI e formação em andamento. O modelo é presencial em Recife, atendendo à preferência geográfica.",
+    "link": "https://br.indeed.com/viewjob?jk=464a4fe987857ead",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "9e5f67b023",
+    "titulo": "Assistente Administrativo | Oncologia Recife/PE",
+    "empresa": "Rede D'Or",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Rotinas Administrativas",
+      "Gestão de Documentos"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo na Rede D'Or em Recife possui alta aderência ao perfil do candidato, exigindo rotinas administrativas, controle de notas fiscais, compras e Excel, ferramentas e conhecimentos que o candidato possui através de suas experiências prévias no SENAI e em administração. O nível de Assistente é compatível e a localização é em Recife, atendendo aos requisitos geográficos.",
+    "link": "https://br.indeed.com/viewjob?jk=1d34feb6b39f5390",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "6fd0772fb1",
+    "titulo": "AUXILIAR ADMINISTRATIVO.",
+    "empresa": "VISUAL LINK COMUNICACOES MULTIMIDIA LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Rotinas Administrativas",
+      "Rotinas Financeiras",
+      "Atendimento ao Cliente",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga é para Auxiliar Administrativo com foco no setor financeiro, exigindo rotinas administrativas, financeiras e atendimento ao cliente, o que se alinha muito bem com as experiências anteriores do candidato no SENAI e suas habilidades em Excel e sistemas de gestão. O nível é júnior/auxiliar e o modelo é presencial (presumidamente em Recife/Região Metropolitana com base no contexto, embora não especifique o bairro exato, mas atende aos critérios geográficos).",
+    "link": "https://br.indeed.com/viewjob?jk=0040e3d596d7a608",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "45a3d530da",
+    "titulo": "Secretária/Recepcionista",
+    "empresa": "NIGH Nucleo Integrado de Gastro Hepatologia",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Atendimento",
+      "Rotinas Administrativas",
+      "Ferramentas Digitais",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga de Secretária/Recepcionista no Recife é compatível com o perfil por ser presencial na região metropolitana, nível operacional/administrativo e envolver atendimento e rotinas administrativas. Apesar de o candidato ter foco em TI/Administração mais técnica, suas habilidades de comunicação e organização atendem bem aos requisitos.",
+    "link": "https://br.indeed.com/viewjob?jk=833f1292e3d11ae4",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "c0dbb33faa",
+    "titulo": "Assistente Administrativo | Recife",
+    "empresa": "Bruno Vanderlei Advogados",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Organização de Documentos"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo em Recife possui boa aderência ao perfil do candidato, que tem experiência prévia em rotinas administrativas e financeiras, além de habilidades em planilhas e organização de documentos. O nível do cargo é compatível (Assistente) e a localização é em Recife no modelo híbrido, atendendo plenamente aos critérios de elegibilidade.",
+    "link": "https://br.indeed.com/viewjob?jk=216f51892a792583",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "332e4b446b",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "PESSOAS & NEGOCIOS - GESTAO DE PESSOAS E CONSULTORIA LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Faturamento",
+      "Notas Fiscais",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "Vaga de Auxiliar Administrativo em Recife/PE, totalmente alinhada ao perfil do candidato em termos de atividades financeiras e administrativas, nível de cargo júnior/auxiliar e localização.",
+    "link": "https://br.indeed.com/viewjob?jk=8bc1698cf4ee1ca7",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "8b932c979e",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "Jobbol",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4505415592",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "6c5a8f36d8",
+    "titulo": "AUXILIAR ADMINISTRATIVO (Vita24h)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 10,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Rotinas Administrativas",
+      "Organização de Documentos"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Vita24h em Recife possui excelente aderência ao perfil do candidato, que tem experiência prévia em rotinas administrativas, controle de documentos, planilhas e atendimento. O nível do cargo é compatível (Auxiliar) e a localização é em Recife, atendendo perfeitamente aos critérios estabelecidos.",
+    "link": "https://br.indeed.com/viewjob?jk=2381ce0da2472ebb",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "9849978b12",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "Performance Log Transportes",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Rotinas Administrativas",
+      "Financeiro",
+      "RH"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Performance Log Transportes exige ensino superior em andamento (o candidato cursa Sistemas de Informação) e experiência em rotinas administrativas, financeiras e de RH, o que se alinha bem com o perfil. Contudo, a vaga é presencial sem especificação exata do bairro/cidade na Região Metropolitana do Recife, e exige ensino superior completo como obrigatório em alguns trechos. A compatibilidade é boa, mas perde alguns pontos devido ao nível de exigência de formação e ao modelo presencial sem confirmação exata da localidade.",
+    "link": "https://br.indeed.com/viewjob?jk=2e841aace4b18511",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "00d54108c9",
+    "titulo": "Auxiliar Administrativo (a) | Bancário",
+    "empresa": "QCA",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo no QCA é compatível com o perfil, pois exige rotinas administrativas, controle de planilhas e sistemas, além de boa comunicação. O nível do cargo é de Auxiliar, adequado para o candidato, embora o curso solicitado seja Administração (o candidato cursa Sistemas de Informação). A localização não foi explicitada no texto, mas as atividades e exigências gerais alinham-se bem à experiência prévia do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=5f8a117a73dd62a9",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "e1aae6ea93",
+    "titulo": "RECEPCIONISTA (Auto Escola Shalon)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Atendimento ao Público",
+      "Suporte Administrativo",
+      "Organização de Documentos",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga de Recepcionista na Auto Escola Shalon em Recife possui boa aderência ao perfil do candidato, exigindo atendimento e suporte administrativo. O nível do cargo é compatível e a localização em Recife atende perfeitamente à preferência, embora a remuneração não tenha sido informada.",
+    "link": "https://br.indeed.com/viewjob?jk=eca2da7820511f6a",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "250e6d1ab7",
+    "titulo": "ASSISTENTE ADMINISTRATIVO - Macaxeira (Bússola Comércio e Serviços)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Rotinas Administrativas",
+      "Atendimento"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo em Recife (bairro Macaxeira) apresenta altíssima compatibilidade com o perfil. As atividades envolvem suporte a rotinas administrativas, financeiras, fiscal, DP e compras, alinhadas com a experiência prévia do candidato no SENAI. O nível do cargo é Assistente (compatível) e a localização é em Recife, atendendo perfeitamente à preferência geográfica.",
+    "link": "https://br.indeed.com/viewjob?jk=46d2ed495e6b6930",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "83eca7ab1a",
+    "titulo": "ASSISTENTE FINANCEIRO JÚNIOR - Zona Norte (RH Veronica Leão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Controle Financeiro",
+      "Contas a Pagar",
+      "Relatórios Financeiros"
+    ],
+    "resumo_ia": "A vaga é para Assistente Financeiro Júnior em Recife (Zona Norte), com atividades perfeitamente alinhadas ao perfil do candidato (rotinas financeiras, contas a pagar, relatórios e Excel). O nível é Júnior (efetivo), a localização é em Recife (Região Metropolitana) e a remuneração e benefícios são atrativos. O candidato possui experiência prévia com apropriação e planilhas financeiras no SENAI.",
+    "link": "https://br.indeed.com/viewjob?jk=85d64453c94a8d0e",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "f9e3b7da9c",
+    "titulo": "ASSISTENTE DE CUSTOMER SUCESS JÚNIOR - Santana - Sem experiência (CX Trade)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 6,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Atendimento ao Cliente",
+      "Suporte",
+      "Relacionamento"
+    ],
+    "resumo_ia": "Vaga de Assistente de Customer Success Júnior em Recife (Santana) de modelo presencial. Aderente ao nível do cargo e localização, com atividades de suporte e atendimento que dialogam com a experiência do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=b53377d3c2763cb1",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "c3a2a6bcfa",
+    "titulo": "ASSISTENTE DE E-COMMERCE - Prazeres (Palma Máquinas)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "E-commerce",
+      "Marketplaces",
+      "Excel",
+      "Atendimento"
+    ],
+    "resumo_ia": "A vaga de Assistente de E-commerce em Jaboatão dos Guararapes (Prazeres - Região Metropolitana do Recife) é compatível com o perfil, pois exige nível de Assistente, ensino superior em andamento e envolve rotinas operacionais e administrativas. A localização atende à preferência geográfica e a nota reflete a boa aderência às competências gerais do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=87f577ec0c1cb40a",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "1be571b07c",
+    "titulo": "ASSISTENTE DE LOGISTICA",
+    "empresa": "VENTANA SERRA DO BRASIL AGENCIAMENTO DE CARGAS LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Logística",
+      "Excel",
+      "Atendimento",
+      "Sistemas de Gestão"
+    ],
+    "resumo_ia": "A vaga de Assistente de Logística apresenta boa compatibilidade com o perfil do candidato. A área de atuação envolve rotinas operacionais e administrativas, conferência e organização de documentos, além de atualização de planilhas e atendimento, o que se alinha bem com a experiência prévia do candidato em cargos administrativos. O nível da vaga é Assistente (compatível com o desejo do candidato) e a localização é em Recife - PE, atendendo ao critério de Região Metropolitana. A nota foi 7 considerando a aderência às rotinas administrativas e ao nível do cargo.",
+    "link": "https://br.indeed.com/viewjob?jk=014ffa2860df9df8",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "57136cbe5a",
+    "titulo": "Auxiliar Fiscal",
+    "empresa": "CAN Consultoria e Assessoria de Negócios",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Legislação Tributária",
+      "Lançamento de Notas Fiscais",
+      "Atendimento ao Cliente"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Fiscal na CAN Consultoria é presencial em tempo integral, exigindo conhecimentos em Excel e rotinas fiscais. O perfil do candidato possui boa aderência em rotinas administrativas, financeiras, Excel e suporte, além de estar cursando ensino superior em área correlata e ter experiência com documentos fiscais, resultando em uma nota 7 e elegibilidade para candidatura.",
+    "link": "https://br.indeed.com/viewjob?jk=d049066af82fa59d",
+    "data_coleta": "2026-12-26",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
