@@ -111,7 +111,7 @@ def main():
 
         try:
             df = scrape_jobs(
-                site_name=["indeed"],
+                site_name=["indeed", "linkedin", "glassdoor"],
                 search_term=termo,
                 location="Recife, Pernambuco, Brazil",
                 results_wanted=20,
