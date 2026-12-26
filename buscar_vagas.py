@@ -1,7 +1,9 @@
 import os
 import re
 import json
+import time
 import hashlib
+import unicodedata
 from datetime import datetime
 import pandas as pd
 from pydantic import BaseModel
@@ -35,17 +37,30 @@ def salvar_json(caminho, dados):
 def gerar_id(link):
     return hashlib.md5(link.encode("utf-8")).hexdigest()[:10]
 
+def normalizar_texto(texto):
+    texto = str(texto).lower()
+    return "".join(
+        c for c in unicodedata.normalize("NFKD", texto)
+        if not unicodedata.combining(c)
+    )
+
 def titulo_bloqueado(titulo, perfil):
-    t = str(titulo).lower()
-    for palavra in perfil.get("palavras_bloqueadas_titulo", []):
-        if re.search(rf"\b{re.escape(palavra.lower())}\b", t):
+    t = normalizar_texto(titulo)
+    bloqueio_fixo = [
+        "estagio", "estagiario", "estagiaria", "intern", "internship",
+        "aprendiz", "jovem aprendiz", "senior", "pleno", "coordenador", "gerente"
+    ]
+    bloqueio_perfil = [normalizar_texto(p) for p in perfil.get("palavras_bloqueadas_titulo", [])]
+    for palavra in set(bloqueio_fixo + bloqueio_perfil):
+        if re.search(rf"\b{re.escape(palavra)}\b", t):
             return True
     return False
 
 def titulo_prioritario(titulo, perfil):
-    t = str(titulo).lower()
-    for palavra in perfil.get("palavras_prioritarias_titulo", []):
-        if re.search(rf"\b{re.escape(palavra.lower())}\b", t):
+    t = normalizar_texto(titulo)
+    prioritarias = [normalizar_texto(p) for p in perfil.get("palavras_prioritarias_titulo", [])]
+    for palavra in set(["administrativo", "administrativa", "ti"] + prioritarias):
+        if re.search(rf"\b{re.escape(palavra)}\b", t):
             return True
     return False
 
@@ -114,10 +129,11 @@ def main():
                 site_name=["indeed", "linkedin", "glassdoor"],
                 search_term=termo,
                 location="Recife, Pernambuco, Brazil",
-                results_wanted=20,
+                results_wanted=10,
                 hours_old=168,
                 country_indeed="Brazil",
             )
+            print(f"Termo '{termo}': {0 if df is None else len(df)} vagas encontradas.")
         except Exception as e:
             print(f"Erro ao buscar '{termo}': {e}")
             continue
@@ -144,6 +160,7 @@ def main():
 
             avaliacao = None
             if tem_descricao:
+                time.sleep(4.5)
                 try:
                     avaliacao = avaliar_com_gemini(
                         client,
@@ -169,30 +186,3 @@ def main():
                     "link": link,
                     "data_coleta": hoje,
                     "status": "nova",
-                    "respostas_geradas": {}
-                })
-                novas_adicionadas += 1
-            elif eh_prioritaria:
-                vagas.append({
-                    "id": gerar_id(link),
-                    "titulo": titulo,
-                    "empresa": str(row.get("company", "")),
-                    "plataforma": str(row.get("site", "")).capitalize(),
-                    "nota_ia": 0,
-                    "prioritaria": True,
-                    "modelo_trabalho": "Não informado",
-                    "stack": [],
-                    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
-                    "link": link,
-                    "data_coleta": hoje,
-                    "status": "nova",
-                    "respostas_geradas": {}
-                })
-                novas_adicionadas += 1
-
-    salvar_json(ARQUIVO_VISTAS, vistas[-MAX_VISTAS:])
-    salvar_json(ARQUIVO_VAGAS, vagas)
-    print(f"Concluído. {novas_adicionadas} novas vagas aprovadas salvas em {ARQUIVO_VAGAS} (total: {len(vagas)}/{MAX_VAGAS}).")
-
-if __name__ == "__main__":
-    main()
