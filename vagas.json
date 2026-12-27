@@ -1228,5 +1228,59 @@
     "data_coleta": "2026-12-26",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "ca59d8deb8",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "HERBET SANTOS AUTO PEÇAS LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Herbet Santos Auto Peças é presencial e oferece compatibilidade com o perfil do candidato no que tange ao nível do cargo e rotinas administrativas. Contudo, a localidade exata não foi especificada na descrição, assumindo-se compatível por ser na região de abrangência ou sem restrição geográfica imposta. O candidato possui experiência prévia em rotinas administrativas e financeiras.",
+    "link": "https://br.indeed.com/viewjob?jk=fe94f68bc3c9c1b2",
+    "data_coleta": "2026-12-27",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "6a88350f20",
+    "titulo": "Assistente administrativo",
+    "empresa": "CAF Seguros",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4504727711",
+    "data_coleta": "2026-12-27",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "0412e65e61",
+    "titulo": "Assistente Comercial",
+    "empresa": "AQUA Pernambuco",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Rotinas Administrativas",
+      "Atendimento ao Cliente",
+      "Análise de Dados",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga de Assistente Comercial na Aqua Pernambuco em Pernambuco exige rotinas administrativas e atendimento, o que se alinha muito bem com o perfil e experiências do candidato em suporte administrativo e financeiro. O nível de assistente é compatível, a localidade atende à preferência e as ferramentas e habilidades exigidas convergem com o background do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=4993a3b7b4b34b2b",
+    "data_coleta": "2026-12-27",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
