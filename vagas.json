@@ -1375,5 +1375,65 @@
     "data_coleta": "2026-12-28",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "9ba8153c86",
+    "titulo": "AUXILIAR ADMINISTRATIVO - Macaxeira (SM ENGENHARIA)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Rotinas Administrativas",
+      "Organização de Documentos"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Macaxeira (Recife) possui alta aderência ao perfil, exigindo ensino superior em andamento e experiência com rotinas administrativas, atendimento e planilhas, compatível com o nível júnior/auxiliar e localização do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=5a40fd3b88925bf6",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "5ee5dd551e",
+    "titulo": "AUXILIAR CONTÁBIL (Pad Saúde)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Sistemas de Gestão",
+      "Contabilidade",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Contábil na Pad Saúde exige ensino superior em andamento e experiência prévia em rotinas administrativas e financeiras, o que se alinha com o perfil do candidato. O modelo de trabalho é presencial em Recife, atendendo à preferência de localização.",
+    "link": "https://br.indeed.com/viewjob?jk=bb12704c302aebf0",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "b9a8b82f3d",
+    "titulo": "AUXILIAR ADMINISTRATIVO - Centro (CREDbis)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 10,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Atendimento",
+      "Organização de Documentos",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na CREDbis em Camaragibe é altamente compatível com o perfil do candidato. O nível do cargo (Auxiliar) e o modelo de trabalho presencial na Região Metropolitana do Recife atendem perfeitamente aos critérios geográficos e de senioridade. As atividades exigidas (organização de documentos, atendimento, relatórios e planilhas) alinham-se diretamente com a experiência anterior do candidato como Auxiliar Administrativo e Estagiário Administrativo/TI.",
+    "link": "https://br.indeed.com/viewjob?jk=939b4bd605b2cc05",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
