@@ -1282,5 +1282,98 @@
     "data_coleta": "2026-12-27",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "65cc2bb0e5",
+    "titulo": "Assistente Departamento Fiscal",
+    "empresa": "CAN Consultoria e Assessoria de Negócios",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Legislação Tributária",
+      "Nota Fiscal",
+      "Atendimento ao Cliente"
+    ],
+    "resumo_ia": "A vaga de Assistente Departamento Fiscal exige rotinas administrativas e financeiras, uso de Excel e atendimento, compatíveis com a experiência do candidato em apropriação financeira, emissão de documentos fiscais e rotinas administrativas. O nível do cargo é Assistente e a localização é presencial na região, alinhando-se bem com o perfil, embora o curso superior do candidato seja em Sistemas de Informação em vez de Contábeis ou Administração.",
+    "link": "https://br.indeed.com/viewjob?jk=ae6acd471acf910d",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "b6d30185a8",
+    "titulo": "Auxiliar Administrativo",
+    "empresa": "Jobbol",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4506818844",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "e68fe2122d",
+    "titulo": "Assistente Financeiro I - Sem experiência",
+    "empresa": "Caderno Nacional",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Contas a Pagar",
+      "Rotinas Financeiras"
+    ],
+    "resumo_ia": "A vaga de Assistente Financeiro I na Caderno Nacional, localizada na zona norte de Recife/PE, possui excelente aderência ao perfil do candidato. O cargo é de nível Assistente, compatível com a busca, e exige rotinas administrativas e financeiras com as quais o candidato já possui experiência (contas a pagar, relatórios, notas fiscais, Excel e organização de documentos). A localização (Recife) atende perfeitamente à preferência, resultando em uma alta nota de compatibilidade e recomendação para candidatura.",
+    "link": "https://br.indeed.com/viewjob?jk=9abed34f0af61afb",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "65de9532bf",
+    "titulo": "ASSISTENTE MARKETING - São José (3B Distribuições)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Marketing",
+      "Canva",
+      "Atendimento"
+    ],
+    "resumo_ia": "A vaga de Assistente de Marketing em Recife é compatível com o perfil do candidato, que possui experiência prévia como analista de marketing, além de conhecimentos em ferramentas como Canva e habilidades de comunicação. O nível do cargo é de Assistente (compatível) e a localização é em Recife (Região Metropolitana), permitindo a candidatura. A vaga atende aos critérios de marketing, ferramentas, nível e localização.",
+    "link": "https://br.indeed.com/viewjob?jk=15a47c5809339af0",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "2fcb784ca5",
+    "titulo": "Assistente de TI",
+    "empresa": "Novo Atacarejo",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Suporte de TI",
+      "Atendimento",
+      "Infraestrutura"
+    ],
+    "resumo_ia": "A vaga de Assistente de TI no Novo Atacarejo possui boa aderência ao perfil do candidato, pois ele é graduando em Sistemas de Informação e possui experiência com suporte técnico e abertura de chamados. A localização é presencial na região metropolitana e o nível do cargo é de Assistente, atendendo aos requisitos.",
+    "link": "https://br.indeed.com/viewjob?jk=5de42e417f805491",
+    "data_coleta": "2026-12-28",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
