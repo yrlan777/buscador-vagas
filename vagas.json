@@ -1634,5 +1634,77 @@
     "data_coleta": "2026-12-29",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "e025529729",
+    "titulo": "Assistente Administrativo Operacional",
+    "empresa": "KEYPPY DEDETIZAÇÕES LTDA",
+    "plataforma": "Indeed",
+    "nota_ia": 6,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office"
+    ],
+    "resumo_ia": "A vaga é para Assistente Administrativo Operacional, nível compatível com o perfil (Júnior/Assistente), exigindo Excel e suporte operacional. No entanto, o local de trabalho é presencial e a cidade exata não foi especificada na descrição, embora o perfil do candidato seja da Região Metropolitana do Recife. As atividades de suporte administrativo e planilhas possuem boa aderência.",
+    "link": "https://br.indeed.com/viewjob?jk=8f6af498adaa15fb",
+    "data_coleta": "2026-12-29",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "d6154b03fc",
+    "titulo": "Assistente Júnior - Setor Fiscal",
+    "empresa": "AGR CONTABIL",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Sistemas ERP",
+      "Rotinas Fiscais"
+    ],
+    "resumo_ia": "A vaga de Assistente Júnior - Setor Fiscal na AGR Contabil é compatível com o perfil, pois exige nível júnior (efetivo CLT) e envolve rotinas administrativas, controle de documentos, planilhas e uso de sistemas ERP. O candidato possui experiência prévia em rotinas financeiras e administrativas, planilhas e organização de documentos, embora a formação seja em Sistemas de Informação. A localidade é presencial.",
+    "link": "https://br.indeed.com/viewjob?jk=a3d4ed0479ef3b8e",
+    "data_coleta": "2026-12-29",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "db03117319",
+    "titulo": "Auxiliar Administrativo | Centro de Distribuição | Regional PE",
+    "empresa": "Rede D'Or",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4507057829",
+    "data_coleta": "2026-12-29",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "bf9355f557",
+    "titulo": "Auxiliar de Marketing Digital",
+    "empresa": "Storm",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Marketing Digital",
+      "Canva",
+      "Redes Sociais",
+      "Excel"
+    ],
+    "resumo_ia": "A vaga de Auxiliar de Marketing Digital na Storm Studio em Recife/PE apresenta excelente compatibilidade com o perfil do candidato. O cargo é de nível auxiliar, com modalidade presencial na região metropolitana, atendendo aos critérios geográficos e de senioridade. As atividades envolvem criação de conteúdo e suporte de marketing, área em que o candidato possui experiência prévia na Seed a Bit e cursos na Rock Content, além de dominar ferramentas como Canva.",
+    "link": "https://br.indeed.com/viewjob?jk=350c2035dfe23d3d",
+    "data_coleta": "2026-12-29",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
