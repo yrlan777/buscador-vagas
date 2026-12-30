@@ -1706,5 +1706,199 @@
     "data_coleta": "2026-12-29",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "83d14d3a8f",
+    "titulo": "Assistente Administrativo III - Assessoria de Qualidade - CHUR / HGMI",
+    "empresa": "Unimed",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Canva",
+      "Gestão Documental"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo III na Unimed apresenta boa compatibilidade com o perfil, pois exige rotinas administrativas, controle de planilhas em Excel, organização documental e uso de ferramentas de suporte como o Canva. O candidato está cursando Sistemas de Informação, tem experiência administrativa prévia e está localizado na região metropolitana de Recife. O único ponto de menor aderência é o requisito específico em Gestão da Qualidade, mas as demais competências alinham-se bem ao nível júnior/assistente.",
+    "link": "https://br.indeed.com/viewjob?jk=9b54fad07d381499",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "f5be760e71",
+    "titulo": "AUXILIAR ADMINISTRATIVO - Santo Amaro (Santa Casa de Misericórdia do Recife)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Rotinas Administrativas",
+      "Atendimento",
+      "Excel",
+      "Controle de Documentos"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Santa Casa de Misericórdia do Recife apresenta boa compatibilidade com o perfil do candidato. As atividades envolvem rotinas administrativas, agendamentos, controle de documentos e atendimento, alinhadas com o objetivo e as experiências anteriores do candidato (como auxiliar administrativo e estagiário administrativo). O nível do cargo é de Auxiliar (compatível) e a localização é em Recife (Região Metropolitana), atendendo à preferência do candidato. Não há regras de descarte aplicáveis.",
+    "link": "https://br.indeed.com/viewjob?jk=7626fa55c90671e7",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "8aa70fc71d",
+    "titulo": "Administrativo - PCD",
+    "empresa": "NutriHouse",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4505326285",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "de6f7c8c37",
+    "titulo": "ASSISTENTE FINANCEIRO - Ilha do Leite (Armorial Gestão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": false,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Contas a pagar e receber",
+      "Conciliação bancária",
+      "Fluxo de caixa"
+    ],
+    "resumo_ia": "A vaga é altamente compatível com o perfil do candidato. O cargo de Assistente Financeiro na Ilha do Leite, em Recife, atende perfeitamente ao nível desejado (Assistente) e à localização (Recife e Região Metropolitana, aceitando Camaragibe). As atividades envolvem rotinas financeiras como contas a pagar/receber e fluxo de caixa, que alinham-se diretamente com a experiência prévia do candidato no SENAI. A modalidade é híbrida e os requisitos de ensino superior em andamento são atendidos.",
+    "link": "https://br.indeed.com/viewjob?jk=ca0dedcfeda9d978",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "c5325b806b",
+    "titulo": "ASSISTENTE FINANCEIRO (Armorial Gestão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 10,
+    "prioritaria": false,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Contas a pagar e receber",
+      "Conciliação bancária",
+      "Fluxo de caixa"
+    ],
+    "resumo_ia": "A vaga de Assistente Financeiro na Armorial Gestão apresenta alta compatibilidade com o perfil do candidato. O cargo de Assistente é perfeitamente adequado, as atividades envolvem rotinas financeiras e administrativas (como contas a pagar/receber, conciliação e emissão de notas fiscais) nas quais o candidato possui experiência prévia no SENAI. A localização em Recife/Jaboatão e o modelo híbrido atendem perfeitamente aos critérios geográficos do candidato, que reside na Região Metropolitana do Recife.",
+    "link": "https://br.indeed.com/viewjob?jk=eeedb24b3c177314",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "5fe6bb6340",
+    "titulo": "Supervisor Administrativo",
+    "empresa": "Ponto RH Consultoria",
+    "plataforma": "Indeed",
+    "nota_ia": 2,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Gestão de Processos",
+      "Suporte de TI"
+    ],
+    "resumo_ia": "A vaga é para Supervisor Administrativo, configurando um cargo de liderança/sênior, o que viola a regra rígida de descarte do perfil do candidato (que busca níveis de Assistente, Auxiliar ou Júnior). Portanto, a vaga foi descartada.",
+    "link": "https://br.indeed.com/viewjob?jk=1e31eb7c5ba87c22",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "a86e162bfc",
+    "titulo": "Assistente Administrativo | Centro de Distribuição | Regional PE",
+    "empresa": "Rede D'Or",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Pacote Office",
+      "Rotinas Administrativas"
+    ],
+    "resumo_ia": "A vaga de Assistente Administrativo na Rede D'Or possui alta compatibilidade com o perfil. Envolve rotinas administrativas, controle de relatórios, indicadores e uso de Excel, alinhando-se perfeitamente com a experiência anterior do candidato como estagiário administrativo. O nível do cargo é Assistente e a localização é em Pernambuco, atendendo aos critérios estabelecidos.",
+    "link": "https://br.indeed.com/viewjob?jk=8168a6d78ac2680d",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "2591b72bf9",
+    "titulo": "ASSISTENTE FINANCEIRO (Armorial Gestão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": false,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Contas a pagar",
+      "Contas a receber",
+      "Conciliação bancária",
+      "Fluxo de caixa"
+    ],
+    "resumo_ia": "A vaga de Assistente Financeiro na Armorial Gestão apresenta alta compatibilidade com o perfil. Envolve rotinas financeiras (contas a pagar/receber, fluxo de caixa, conciliação), o nível do cargo é de Assistente (compatível com a meta do candidato) e o modelo de trabalho é híbrido com sede em Recife, atendendo perfeitamente à localização do candidato em Camaragibe/Recife.",
+    "link": "https://br.indeed.com/viewjob?jk=ae750cf443bb4c77",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "4a6c056543",
+    "titulo": "PE - Recife | Assistente de Logística",
+    "empresa": "Grupo LOS",
+    "plataforma": "Indeed",
+    "nota_ia": 6,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Controle de Documentos",
+      "Atendimento",
+      "Logística"
+    ],
+    "resumo_ia": "A vaga é para Assistente de Logística Jr em Recife-PE, modalidade presencial. O candidato possui experiência em rotinas administrativas, controle de documentos e Excel, além de estar na região correta e no nível júnior adequado, embora a área principal seja logística e não TI/Marketing diretamente, há boa aderência administrativa.",
+    "link": "https://br.indeed.com/viewjob?jk=056186987c2c0dbe",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "9d8604bd79",
+    "titulo": "Assistente Administrativo - Jaboatão - PE",
+    "empresa": "Loxam do Brasil",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Excel",
+      "Suporte Administrativo",
+      "Rotinas Financeiras",
+      "Suporte de TI"
+    ],
+    "resumo_ia": "A vaga possui excelente aderência ao perfil do candidato, que tem experiência prévia em rotinas administrativas, financeiras e suporte de TI, além de conhecimento em ferramentas exigidas como Excel. O nível de Assistente é perfeitamente compatível com o objetivo do candidato, e a localização em Jaboatão - PE atende ao critério de proximidade com a Região Metropolitana do Recife.",
+    "link": "https://br.indeed.com/viewjob?jk=8db71343d3d06d12",
+    "data_coleta": "2026-12-30",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
