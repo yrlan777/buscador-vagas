@@ -1900,5 +1900,95 @@
     "data_coleta": "2026-12-30",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "878f7389df",
+    "titulo": "ASSISTENTE ADMINISTRATIVO - PCD",
+    "empresa": "Grupo Referencial",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4507544592",
+    "data_coleta": "2026-12-31",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "096f7ae1b2",
+    "titulo": "Assistente Administrativo Suape - Distribuição",
+    "empresa": "Solar Coca-Cola",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4506740730",
+    "data_coleta": "2026-12-31",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "5be344207c",
+    "titulo": "Auxiliar Administrativo | Centro de Distribuição | Regional PE",
+    "empresa": "Rede D'Or",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": true,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Rotinas Administrativas",
+      "Excel",
+      "Controle de Estoque",
+      "Atendimento"
+    ],
+    "resumo_ia": "A vaga de Auxiliar Administrativo na Rede D'Or (Centro de Distribuição PE) possui boa aderência às rotinas administrativas e ao perfil do candidato, que possui experiência prévia na área administrativa e em controle de documentos e planilhas. O nível do cargo é de Auxiliar, compatível com o desejado. O modelo é presencial em Pernambuco (Região Metropolitana do Recife), atendendo aos critérios de localização, e a escolaridade exigida é Ensino Médio Completo, sendo o candidato graduando em Sistemas de Informação. A nota foi ajustada considerando que a vaga foca mais em logística e estoque do que em TI/marketing, mas ainda assim é altamente aplicável.",
+    "link": "https://br.indeed.com/viewjob?jk=e48d7029c1be91ef",
+    "data_coleta": "2026-12-31",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "6490e6c0d0",
+    "titulo": "ASSISTENTE FINANCEIRO (Armorial Gestão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": false,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Contas a pagar e receber",
+      "Conciliação bancária",
+      "Fluxo de caixa"
+    ],
+    "resumo_ia": "A vaga é de Assistente Financeiro na Armorial Gestão com atuação híbrida, considerando candidatos de Camaragibe e Recife. O perfil do candidato possui forte aderência com experiência prévia em rotinas financeiras, administrativas e uso de sistemas, cursando Sistemas de Informação e atendendo aos critérios de nível e localização.",
+    "link": "https://br.indeed.com/viewjob?jk=97e4e5df56a1cb9f",
+    "data_coleta": "2026-12-31",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "3151066ab7",
+    "titulo": "Técnico de Suporte Jr",
+    "empresa": "virtua byte",
+    "plataforma": "Indeed",
+    "nota_ia": 8,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Suporte de TI",
+      "Hardware",
+      "Software",
+      "Redes"
+    ],
+    "resumo_ia": "A vaga de Técnico de Suporte Jr em Paulista/PE é compatível com o perfil do candidato, pois exige nível júnior e atendimento a usuários. A localização em Paulista faz parte da Região Metropolitana do Recife, atendendo ao critério geográfico. O modelo é presencial e o candidato possui forte afinidade com suporte e TI.",
+    "link": "https://br.indeed.com/viewjob?jk=3aff8c340c1c7545",
+    "data_coleta": "2026-12-31",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
