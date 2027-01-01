@@ -1990,5 +1990,59 @@
     "data_coleta": "2026-12-31",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "c113575954",
+    "titulo": "Assistente Administrativo III - Assessoria de Qualidade - CHUR / HGMI",
+    "empresa": "Unimed Recife",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4505701620",
+    "data_coleta": "2027-01-01",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "e49150b0ef",
+    "titulo": "Analista de Planejamento Financeiro Jr",
+    "empresa": "Grupo Moura",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Não informado",
+    "stack": [
+      "Excel",
+      "Finanças",
+      "Projeções Financeiras"
+    ],
+    "resumo_ia": "A vaga é para Analista de Planejamento Financeiro Jr no Grupo Moura, exigindo conhecimentos em demonstrações financeiras e Excel intermediário/avançado, com foco em rotinas financeiras e orçamentos. O candidato possui experiência prévia com apropriação e planilhas financeiras, além de Excel intermediário, mas a formação exigida lista áreas tradicionais de negócios e engenharia (embora o candidato faça Sistemas de Informação). A nota reflete a boa aderência em termos de nível (Júnior) e competências financeiras, embora o modelo exato de trabalho não esteja explícito na descrição.",
+    "link": "https://br.indeed.com/viewjob?jk=5e98a8190429c3f6",
+    "data_coleta": "2027-01-01",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "3d80b3e169",
+    "titulo": "ASSISTENTE FINANCEIRO (Armorial Gestão)",
+    "empresa": "Jobbol",
+    "plataforma": "Indeed",
+    "nota_ia": 9,
+    "prioritaria": false,
+    "modelo_trabalho": "Híbrido",
+    "stack": [
+      "Excel",
+      "Contas a Pagar e Receber",
+      "Conciliação Bancária",
+      "Sistemas de Gestão"
+    ],
+    "resumo_ia": "A vaga de Assistente Financeiro na Armorial Gestão apresenta alta compatibilidade com o perfil do candidato. O cargo é de nível Assistente, com modelo híbrido baseado em Recife e Região Metropolitana (considerando candidatos de Camaragibe), o que atende perfeitamente à preferência geográfica. As atividades exigidas (contas a pagar/receber, conciliação, emissão de boletos, notas fiscais e fluxo de caixa) alinham-se diretamente com a experiência prévia do candidato como Estagiário Administrativo/TI no SENAI, onde atuou com apropriação e planilhas financeiras, além de emitir documentos financeiros. O uso de Excel e sistemas de gestão também é contemplado nas competências do candidato.",
+    "link": "https://br.indeed.com/viewjob?jk=56955ddfb66a7f01",
+    "data_coleta": "2027-01-01",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
