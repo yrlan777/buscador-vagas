@@ -2044,5 +2044,38 @@
     "data_coleta": "2027-01-01",
     "status": "nova",
     "respostas_geradas": {}
+  },
+  {
+    "id": "776bbb1295",
+    "titulo": "Recepcionista – Recife",
+    "empresa": "Dasa",
+    "plataforma": "Indeed",
+    "nota_ia": 7,
+    "prioritaria": false,
+    "modelo_trabalho": "Presencial",
+    "stack": [
+      "Atendimento ao Cliente",
+      "Informática Básica"
+    ],
+    "resumo_ia": "A vaga é para Recepcionista presencial em Recife na empresa Dasa. Embora o perfil do candidato seja mais voltado para administrativo, financeiro e suporte de TI (com graduação em andamento em Sistemas de Informação), a vaga exige atendimento ao cliente e informática básica, o que se alinha parcialmente com a experiência e habilidades de atendimento e rotinas administrativas do candidato. A localização (Recife) e o nível do cargo (compatível com assistente/auxiliar) atendem aos critérios, resultando em uma nota 7 e elegibilidade para candidatura.",
+    "link": "https://br.indeed.com/viewjob?jk=3d90bf49bd86a894",
+    "data_coleta": "2027-01-02",
+    "status": "nova",
+    "respostas_geradas": {}
+  },
+  {
+    "id": "8dab6c23a1",
+    "titulo": "Gestão de Ativos de TI (Goiana-PE)",
+    "empresa": "DXC Technology",
+    "plataforma": "Linkedin",
+    "nota_ia": 0,
+    "prioritaria": true,
+    "modelo_trabalho": "Não informado",
+    "stack": [],
+    "resumo_ia": "Vaga prioritária (Adm/TI) salva sem avaliação da IA.",
+    "link": "https://www.linkedin.com/jobs/view/4499783093",
+    "data_coleta": "2027-01-02",
+    "status": "nova",
+    "respostas_geradas": {}
   }
 ]
